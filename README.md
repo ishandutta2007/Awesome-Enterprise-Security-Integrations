@@ -57,7 +57,7 @@ This repository tracks notable **SaaS/commercial platforms** (with verified star
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending).*
+*Sorted by GitHub_Stars_Count (descending).*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="n8n stars"/></a>  
   Self-hostable workflow automation and iPaaS engine uniting 400+ SaaS/API connectors, webhook triggers, custom Python/JS steps, and AI agents—widely adopted for custom SecOps and IAM automations.
