@@ -15,7 +15,7 @@
 
 *Last updated: December 2026*
 
-This repository tracks notable **SaaS/commercial platforms** (with verified starting prices, free-tier/trial limits, and company revenue/valuation) and **open-source projects** (sorted by GitHub stars) for **Enterprise Security Integrations**. These integration hubs, SOAR engines, security data pipelines, and identity connectors unite disparate firewalls, EDRs, cloud accounts, identity providers, and SIEMs—automating alert enrichment, incident containment, SCIM user deprovisioning, Security-as-Code deployments, and cross-tool telemetry routing.
+This repository tracks notable **SaaS/commercial platforms** (with verified starting prices, free-tier/trial limits, and company revenue/valuation) and **open-source projects** (sorted by GitHub_Stars) for **Enterprise Security Integrations**. These integration hubs, SOAR engines, security data pipelines, and identity connectors unite disparate firewalls, EDRs, cloud accounts, identity providers, and SIEMs—automating alert enrichment, incident containment, SCIM user deprovisioning, Security-as-Code deployments, and cross-tool telemetry routing.
 
 ---
 
@@ -57,7 +57,7 @@ This repository tracks notable **SaaS/commercial platforms** (with verified star
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="n8n stars"/></a>  
   Self-hostable workflow automation and iPaaS engine uniting 400+ SaaS/API connectors, webhook triggers, custom Python/JS steps, and AI agents—widely adopted for custom SecOps and IAM automations.
@@ -145,3 +145,12 @@ If you found this curated list helpful, please consider:
 ## ⚠️ Disclaimer
 
 Pricing, free-tier limits, and company revenue/valuation figures are compiled from publicly available sources as of December 2026 and are subject to change. Always verify current terms directly with the respective vendor.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Security-Integrations&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Security-Integrations_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Security-Integrations_growth.svg">
+  </picture>
+</a>
