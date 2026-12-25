@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Enterprise Integrations (Logpush, SIEM & Zero Trust)](https://cloudflare.com)**  
-
-  Edge security integration suite streaming real-time WAF, DDoS, DNS, and Zero Trust gateway telemetry into SIEM/SOAR tools alongside automated CrowdStrike, SentinelOne, and Okta posture checks.
-
-
-
-- **[Workato (Security & IT Automation)](https://workato.com)**  
-
-  Enterprise iPaaS offering pre-built SecOps recipes uniting Okta, CrowdStrike, Splunk, Jira, and Slack for automated user deprovisioning, phishing triage, and compliance approvals.
-
-
-
-- **[Tray.ai (formerly Tray.io)](https://tray.ai)**  
-
-  Composable AI and iPaaS automation platform empowering security teams to orchestrate complex multi-step API workflows across SIEM alerts, vulnerability scanners, and ticketing tools.
-
-
-
-- **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)**  
-
-  Enterprise API-led connectivity and security gateway enforcing OAuth2/OIDC policies, mTLS, threat protection, and unified integration across legacy and cloud security systems.
-
-
-
-- **[Boomi Enterprise Platform](https://boomi.com)**  
-
-  Cloud-native iPaaS uniting low-code integration flows, API security gateways, master identity synchronization, and hybrid runtime Atoms for regulated enterprises.
-
-
-
-- **[Zapier Enterprise](https://zapier.com)**  
-
-  No-code workflow automation platform connecting 7,000+ cloud apps with SOC 2 Type II compliance, SAML SSO, admin permissions, and automated security alert routing.
-
-
-
-- **[HashiCorp Terraform & HCP Terraform](https://terraform.io)**  
-
-  Industry-standard Infrastructure-as-Code platform codifying and integrating AWS/Azure/GCP security groups, IAM roles, Cloudflare WAF rules, and Okta policies with Sentinel guardrails.
-
-
-
-- **[Datadog Cloud SIEM & Workflow Automation](https://datadoghq.com)**  
-
-  Cloud-native observability and security platform correlating logs, traces, and cloud posture signals with automated incident-response playbooks and 800+ integrations.
-
-
-
-- **[Splunk SOAR & Enterprise Security](https://splunk.com)**  
-
-  Industry-benchmark enterprise SIEM and Security Orchestration, Automation, and Response (SOAR) platform integrating hundreds of security tools into automated playbook actions.
-
-
-
-- **[Okta Workflows & Identity Integration Network](https://okta.com)**  
-
-  No-code identity-centric security automation platform triggering real-time account suspension, session revocation, and device quarantine from EDR and SIEM risk signals.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Splunk SOAR & Enterprise Security](https://splunk.com)** | Industry-benchmark enterprise SIEM and Security Orchestration, Automation, and Response (SOAR) platform integrating hundreds of security tools into automated playbook actions. | Commercial SOAR & ES tiers are quote-based (licensed by ingest GB/day or Splunk Virtual Compute units on top of base Splunk). | **Free Community Edition** (on-prem): capped at **100 licensed actions/day**, 1 tenant, and 5 open/new cases. **Free Trials:** 14-day Cloud trial; 60-day Enterprise download trial. | **~$63.33B** FY26 revenue / **~$430B** market cap (Parent: Cisco) |
+| **[Cloudflare Enterprise Integrations (Logpush, SIEM & Zero Trust)](https://cloudflare.com)** | Edge security integration suite streaming real-time WAF, DDoS, DNS, and Zero Trust gateway telemetry into SIEM/SOAR tools alongside automated CrowdStrike, SentinelOne, and Okta posture checks. | Zero Trust Pay-as-you-go starts at **$7/user/month**; Logpush starts at **$0.03/GB** (internal) or **$0.10/GB** (external) after free allowance. | **Free Forever:** Zero Trust up to **50 users** (3 network locations, 24h log retention); Logpush includes **25 GB/month** free internal & external exports + **1 GB/month** transformations. | **~$2.7B+** TTM revenue / **~$143B** market cap |
+| **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)** | Enterprise API-led connectivity and security gateway enforcing OAuth2/OIDC policies, mTLS, threat protection, and unified integration across legacy and cloud security systems. | Starts at **$2,000/month** ($24,000/year) for Mule Credits; annual pre-commitments start at **$50,000/year**. | **30-day free trial** with full Anypoint Platform portfolio access (no credit card required). | **~$45B–$46B** TTM revenue / **~$124B** market cap (Parent: Salesforce) |
+| **[Datadog Cloud SIEM & Workflow Automation](https://datadoghq.com)** | Cloud-native observability and security platform correlating logs, traces, and cloud posture signals with automated incident-response playbooks and 800+ integrations. | Cloud SIEM starts at **$5.00/GB** (or per 1M security events analyzed, annual) + **$0.10/GB** log ingestion; Workflow Automation is billed per run (free when triggered by CSM Pro/Enterprise). | **14-day free trial** across paid security modules. **Free Forever Plan:** up to **5 hosts**, **1-day** metric retention, **no security features**. | **~$4.28B** TTM revenue / **~$65B–$72B** market cap |
+| **[Okta Workflows & Identity Integration Network](https://okta.com)** | No-code identity-centric security automation platform triggering real-time account suspension, session revocation, and device quarantine from EDR and SIEM risk signals. | Workforce Identity Starter begins at **$6/user/month** (billed annually, **$1,500/year** minimum contract). | **30-day free trial** capped at **5 active flows** and **2M total step executions** (Starter tier caps at 5 flows / 50M steps/month). | **~$3.17B** TTM revenue / **~$35B** market cap |
+| **[HashiCorp Terraform & HCP Terraform](https://terraform.io)** | Industry-standard Infrastructure-as-Code platform codifying and integrating AWS/Azure/GCP security groups, IAM roles, Cloudflare WAF rules, and Okta policies with Sentinel guardrails. | Essentials starts at **$0.10/managed resource/month**; Standard at **$0.47/resource/month**; Premium at **$0.99/resource/month** (new sign-ups get ~$500 trial credit). | **Free Forever:** up to **500 managed resources**, unlimited users, **1 concurrent run**, includes state management & Sentinel/OPA policy checks. | **$6.4B** acquisition valuation by IBM (~$583M pre-acquisition revenue) |
+| **[Workato (Security & IT Automation)](https://workato.com)** | Enterprise iPaaS offering pre-built SecOps recipes uniting Okta, CrowdStrike, Splunk, Jira, and Slack for automated user deprovisioning, phishing triage, and compliance approvals. | Pro plan starts at **$75/month** (up to 3 users); Enterprise contracts typically start at **$10,000–$60,000+/year**. | **Free Forever:** $0 plan with a **one-time grant of 50,000 credits** to build and test recipes. | **~$150M** est. ARR / **$5.7B** valuation |
+| **[Zapier Enterprise](https://zapier.com)** | No-code workflow automation platform connecting 7,000+ cloud apps with SOC 2 Type II compliance, SAML SSO, admin permissions, and automated security alert routing. | Professional starts at **$19.99/month** (750 tasks); Team at **$69/month** (2,000 tasks, 25 users); Enterprise is custom-quoted. | **Free Forever:** **100 tasks/month**, restricted to **2-step Zaps** (1 trigger + 1 action) and **15-minute** polling intervals. | **~$310M+** est. ARR / **$5B** valuation |
+| **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS uniting low-code integration flows, API security gateways, master identity synchronization, and hybrid runtime Atoms for regulated enterprises. | Pay-As-You-Go starts at **$99/month** + **$0.05 per Boomi Message**; SMB/Enterprise annual subscriptions average **$50,000+/year**. | **30-day free trial** with test-mode payload caps (**100 documents / 10 MB per run**); production deployment/scheduling locked. | **~$1B** ARR / **$4B** acquisition valuation |
+| **[Tray.ai (formerly Tray.io)](https://tray.ai)** | Composable AI and iPaaS automation platform empowering security teams to orchestrate complex multi-step API workflows across SIEM alerts, vulnerability scanners, and ticketing tools. | Self-serve entry starts at **$50/month**; Pro starts at **$500/month** (7-day log retention); Team starts at **$2,000/month** (30-day retention). | **Free Forever:** $0 plan with a **$100 one-time starter credit** and unlimited seats (metered by tasks). | **~$30M–$70M+** est. revenue / **~$600M** valuation |
 
 
 
