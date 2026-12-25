@@ -1,46 +1,44 @@
-# Awesome-Enterprise-Security-Integrations
+<div align="center">
+  <img src="./assets/banner.svg" alt="Awesome Enterprise Security Integrations Banner" width="100%" />
+  <br /><br />
+  <p>
+    <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+    <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+    <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Security-Integrations/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+    <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+  </p>
+</div>
 
-## Top Enterprise Security Integrations Ecosystem
+# 🛡️ Awesome Enterprise Security Integrations
 
+**A curated list of top SaaS/commercial platforms and open-source GitHub projects for Enterprise Security Integrations, SOAR (Security Orchestration, Automation, and Response), SIEM/XDR telemetry pipelines, Identity & SCIM/OIDC provisioning, and Policy-as-Code.**
 
+*Last updated: December 2026*
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+This repository tracks notable **SaaS/commercial platforms** (with verified starting prices, free-tier/trial limits, and company revenue/valuation) and **open-source projects** (sorted by GitHub stars) for **Enterprise Security Integrations**. These integration hubs, SOAR engines, security data pipelines, and identity connectors unite disparate firewalls, EDRs, cloud accounts, identity providers, and SIEMs—automating alert enrichment, incident containment, SCIM user deprovisioning, Security-as-Code deployments, and cross-tool telemetry routing.
 
-*Focused on SOAR & Security Workflow Automation, SIEM/XDR Log Pipelines, Identity & SCIM/OIDC Provisioning, Security Infrastructure-as-Code, Policy-as-Code & Threat Intelligence Bridges*  
+---
 
-**Last updated: December 2026**
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Security Integrations**. These integration hubs, Security Orchestration, Automation, and Response (SOAR) engines, security data pipelines, and identity connectors unite disparate firewalls, EDRs, cloud accounts, identity providers, and SIEMs—automating alert enrichment, incident containment, SCIM user deprovisioning, Security-as-Code deployments, and cross-tool telemetry routing.
+## 📊 Sector Overview & Market Dynamics
 
+- **Estimated Market Size:** The global Enterprise Security Integrations, SOAR, and SecOps Automation market is estimated at **$1.8B–$2.5B+ in 2026** (expanding at ~14–16% CAGR), driven by cloud-native SIEM/XDR adoption, AI-assisted alert triage, and automated identity/SCIM governance.
+- **Market Structure:** The sector is **moderately fragmented** rather than winner-take-all—large platform incumbents (Cisco/Splunk, Datadog, Salesforce/MuleSoft, Cloudflare, Okta) dominate enterprise suites, while specialized iPaaS/automation vendors (Workato, Boomi, Tray.ai, Zapier) and fast-growing open-source engines (n8n, Wazuh, Shuffle, Tracecat) capture significant mindshare among platform and SecOps teams.
 
+---
 
-**Examples** include Cloudflare Enterprise Integrations (Logpush, SIEM & Zero Trust), Workato, Tray.ai (Tray.io), MuleSoft Anypoint Platform, Boomi, Zapier Enterprise, HashiCorp Terraform, Datadog Cloud SIEM & Workflow Automation, Splunk SOAR & SIEM, and Okta Workflows (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, SOAR & security workflow automation engines (Shuffle, n8n, Activepieces, Tracecat, Tines-style playbooks), SIEM/XDR & security telemetry pipelines (Wazuh, Vector, Fluent Bit, Cribl-style routers), identity & SCIM/SSO bridges (Keycloak, Authentik, Evolveum midPoint), and Security-as-Code / Policy-as-Code engines (OpenTofu, Open Policy Agent, Kyverno, CrowdSec) — ideal for SecOps engineers, security architects, SOAR developers, and platform teams.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 🏢 SaaS/Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,120 +53,95 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS uniting low-code integration flows, API security gateways, master identity synchronization, and hybrid runtime Atoms for regulated enterprises. | Pay-As-You-Go starts at **$99/month** + **$0.05 per Boomi Message**; SMB/Enterprise annual subscriptions average **$50,000+/year**. | **30-day free trial** with test-mode payload caps (**100 documents / 10 MB per run**); production deployment/scheduling locked. | **~$1B** ARR / **$4B** acquisition valuation |
 | **[Tray.ai (formerly Tray.io)](https://tray.ai)** | Composable AI and iPaaS automation platform empowering security teams to orchestrate complex multi-step API workflows across SIEM alerts, vulnerability scanners, and ticketing tools. | Self-serve entry starts at **$50/month**; Pro starts at **$500/month** (7-day log retention); Team starts at **$2,000/month** (30-day retention). | **Free Forever:** $0 plan with a **$100 one-time starter credit** and unlimited seats (metered by tasks). | **~$30M–$70M+** est. revenue / **~$600M** valuation |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
-
-
-- **[Shuffle (`Shuffle/Shuffle`)](https://github.com)**  
-
-  Flagship open-source Security Orchestration, Automation, and Response (SOAR) platform featuring an OpenAPI-driven app ecosystem that connects SIEMs, EDRs, firewalls, threat intel, and Slack/Jira into visual playbooks.
-
-
-
-- **[Tracecat (`TracecatHQ/tracecat`)](https://github.com)**  
-
-  Modern, developer-friendly open-source AI-assisted security automation and SOAR platform (Tines alternative) built with Python and React for alert enrichment, phishing triage, and case workflows.
-
-
-
-- **[n8n (`n8n-io/n8n`)](https://github.com)**  
-
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="n8n stars"/></a>  
   Self-hostable workflow automation and iPaaS engine uniting 400+ SaaS/API connectors, webhook triggers, custom Python/JS steps, and AI agents—widely adopted for custom SecOps and IAM automations.
 
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** <a href="https://github.com/keycloak/keycloak/stargazers"><img src="https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white" alt="Keycloak stars"/></a>  
+  Open-source Identity and Access Management (IAM) solution providing SSO, OIDC, SAML 2.0, LDAP/AD federation, and fine-grained authorization for modern enterprise applications.
 
+- **[Infisical (`Infisical/infisical`)](https://github.com/Infisical/infisical/stargazers"><img src="https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white" alt="Infisical stars"/></a>  
+  Open-source secrets management platform integrating dynamic credentials, PKI certificates, and `.env` synchronization across Kubernetes, CI/CD runners, and security automation tools.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com)**  
-
-  Modern, TypeScript-first open-source Workato and Zapier alternative offering extensible npm-based connectors, human-in-the-loop Slack/Teams approvals, and self-hosted Docker deployment.
-
-
-
-- **[Wazuh (`wazuh/wazuh`)](https://github.com)**  
-
-  Comprehensive open-source XDR and SIEM platform integrating endpoint agents, cloud APIs (AWS, Azure, GCP, M365, GitHub), vulnerability feeds, and automated active-response scripts.
-
-
-
-- **[Vector (`vectordotdev/vector`) & Fluent Bit (`fluent/fluent-bit`)](https://github.com)**  
-
-  Ultra-fast open-source security telemetry pipelines written in Rust and C (Cribl Stream alternatives) for collecting, parsing, PII-scrubbing, and routing SIEM/WAF logs across destinations.
-
-
-
-- **[OpenTofu (`opentofu/opentofu`)](https://github.com)**  
-
+- **[OpenTofu (`opentofu/opentofu`)](https://github.com/opentofu/opentofu/stargazers"><img src="https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white" alt="OpenTofu stars"/></a>  
   Linux Foundation open-source Infrastructure-as-Code engine managing Cloudflare WAF rules, AWS/GCP/Azure IAM policies, Keycloak realms, and zero-trust networks declaratively with state encryption.
 
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik/stargazers"><img src="https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white" alt="Authentik stars"/></a>  
+  Flexible open-source Identity Provider (IdP) supporting OAuth2, SAML, LDAP, SCIM provisioning, and programmable authentication flows for self-hosted and hybrid enterprises.
 
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces/stargazers"><img src="https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white" alt="Activepieces stars"/></a>  
+  Modern, TypeScript-first open-source Workato and Zapier alternative offering extensible npm-based connectors, human-in-the-loop Slack/Teams approvals, and self-hosted Docker deployment.
 
-- **[Open Policy Agent (`open-policy-agent/opa`) & Kyverno (`kyverno/kyverno`)](https://github.com)**  
+- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector/stargazers"><img src="https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white" alt="Vector stars"/></a>  
+  Ultra-fast open-source security telemetry pipeline written in Rust (Cribl Stream alternative) for collecting, parsing, PII-scrubbing, and routing SIEM/WAF logs across destinations.
 
-  CNCF graduated declarative policy-as-code engines unifying security authorization across API gateways, Kubernetes clusters, Terraform/OpenTofu plans, and microservices.
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh/stargazers"><img src="https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white" alt="Wazuh stars"/></a>  
+  Comprehensive open-source XDR and SIEM platform integrating endpoint agents, cloud APIs (AWS, Azure, GCP, M365, GitHub), vulnerability feeds, and automated active-response scripts.
 
+- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com/crowdsecurity/crowdsec/stargazers"><img src="https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white" alt="CrowdSec stars"/></a>  
+  Collaborative open-source IPS/IDS and threat-intelligence engine analyzing logs and automatically enforcing firewall, Cloudflare, and reverse-proxy bouncers against malicious IPs.
 
+- **[Open Policy Agent (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="OPA stars"/></a>  
+  CNCF graduated declarative policy-as-code engine unifying security authorization across API gateways, Kubernetes clusters, Terraform/OpenTofu plans, and microservices.
 
-- **[Keycloak (`keycloak/keycloak`) & Authentik (`goauthentik/authentik`)](https://github.com)**  
+- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao/stargazers"><img src="https://img.shields.io/github/stars/openbao/openbao?style=social&color=white" alt="OpenBao stars"/></a>  
+  Linux Foundation open-source secrets management and encryption engine (Vault fork) providing dynamic secrets, PKI, and identity-based access control.
 
-  Leading open-source Identity Providers (IdPs) integrating OIDC, SAML 2.0, LDAP/AD federation, WebAuthn MFA, and automated SCIM user provisioning/deprovisioning across enterprise apps.
+- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco/stargazers"><img src="https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white" alt="Falco stars"/></a>  
+  CNCF graduated cloud-native runtime security engine detecting anomalous syscalls, container escapes, and Kubernetes audit events for real-time SIEM/SOAR alerting.
 
+- **[Kyverno (`kyverno/kyverno`)](https://github.com/kyverno/kyverno/stargazers"><img src="https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white" alt="Kyverno stars"/></a>  
+  Kubernetes-native policy-as-code engine validating, mutating, and generating security configurations and image-signature checks without requiring a separate policy language.
 
+- **[Fluent Bit (`fluent/fluent-bit`)](https://github.com/fluent/fluent-bit/stargazers"><img src="https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white" alt="Fluent Bit stars"/></a>  
+  Lightweight, high-performance C-based log and metrics processor forwarding edge, container, and firewall telemetry to SIEMs and cloud data lakes.
 
-- **[Evolveum midPoint (`Evolveum/midpoint`)](https://github.com)**  
+- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe/stargazers"><img src="https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white" alt="Steampipe stars"/></a>  
+  Developer-friendly open-source SQL security posture engine unifying live asset inventory and configuration telemetry from 140+ cloud, SaaS, and identity APIs.
 
-  Enterprise-grade open-source Identity Governance and Administration (IGA) platform synchronizing HRIS authoritative records with downstream Active Directory, LDAP, and SaaS entitlements.
+- **[CloudQuery (`cloudquery/cloudquery`)](https://github.com/cloudquery/cloudquery/stargazers"><img src="https://img.shields.io/github/stars/cloudquery/cloudquery?style=social&color=white" alt="CloudQuery stars"/></a>  
+  High-performance open-source ELT framework syncing cloud, SaaS, and security posture data into PostgreSQL, Snowflake, BigQuery, and S3.
 
-
-
-- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com)**  
-
-  Collaborative open-source Intrusion Prevention System (IPS) and threat-intelligence network integrating log parsers with remediation bouncers across Cloudflare, AWS WAF, NGINX, Caddy, and Linux firewalls.
-
-
-
-- **[TheHive (`TheHive-Project/TheHive`) & Cortex (`TheHive-Project/Cortex`)](https://github.com)**  
-
-  Scalable open-source Security Incident Response Platform (SIRP) and observable analysis engine integrating 150+ threat-intelligence analyzers and active responders.
-
-
-
-- **[MISP (`MISP/MISP`) & OpenCTI (`OpenCTI-Platform/opencti`)](https://github.com)**  
-
-  Industry-standard open-source Threat Intelligence Platforms (TIP) structuring, correlating, and streaming STIX/TAXII Indicators of Compromise (IoCs) directly into SIEMs, EDRs, and firewalls.
-
-
-
-- **[DefectDojo (`DefectDojo/django-DefectDojo`)](https://github.com)**  
-
-  Leading open-source Application Security Posture Management (ASPM) hub ingesting, deduplicating, and normalizing vulnerability findings from 150+ SAST, DAST, container, and cloud scanners.
-
-
-
-- **[Keep (`keephq/keep`)](https://github.com)**  
-
-  Modern open-source AIOps and alert correlation platform deduplicating, enriching, and routing alerts across Datadog, Splunk, Prometheus, Sentry, Wazuh, and PagerDuty/Slack.
-
-
-
-- **[Apache APISIX (`apache/apisix`) & Kong Gateway (`Kong/kong`)](https://github.com)**  
-
-  High-performance open-source API gateways enforcing OIDC/JWT authentication, mTLS, rate limiting, WAF plugins, and audit logging across enterprise service integrations.
-
-
-
-- **[OpenBao (`openbao/openbao`) & Infisical (`Infisical/infisical`)](https://github.com)**  
-
-  Open-source secrets management platforms integrating dynamic credentials, PKI certificates, and `.env` synchronization across Kubernetes, CI/CD runners, and security automation tools.
-
-
-
-- **[Steampipe (`turbot/steampipe`) & CloudQuery (`cloudquery/cloudquery`)](https://github.com)**  
-
-  Developer-friendly open-source SQL and ELT security posture engines unifying asset inventory and configuration telemetry from 140+ cloud, SaaS, and identity APIs.
-
-
-
-- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com)**  
-
+- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor/stargazers"><img src="https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white" alt="Velociraptor stars"/></a>  
   Advanced open-source DFIR and EDR platform exposing programmable VQL APIs for automated remote host quarantine, forensic artifact collection, and SOAR playbook execution.
+
+- **[Tracecat (`TracecatHQ/tracecat`)](https://github.com/TracecatHQ/tracecat/stargazers"><img src="https://img.shields.io/github/stars/TracecatHQ/tracecat?style=social&color=white" alt="Tracecat stars"/></a>  
+  Modern, developer-friendly open-source AI-assisted security automation and SOAR platform (Tines alternative) built with Python and React for alert enrichment, phishing triage, and case workflows.
+
+- **[Shuffle (`Shuffle/Shuffle`)](https://github.com/Shuffle/Shuffle/stargazers"><img src="https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white" alt="Shuffle stars"/></a>  
+  Flagship open-source Security Orchestration, Automation, and Response (SOAR) platform featuring an OpenAPI-driven app ecosystem that connects SIEMs, EDRs, firewalls, threat intel, and Slack/Jira into visual playbooks.
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request to add or update SaaS platforms or open-source security integration projects. Keep descriptions factual, include official links, and verify pricing/star metrics.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Security-Integrations&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Security-Integrations&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Security Integrations**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your SecOps, DevSecOps, and platform engineering teams
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⚠️ Disclaimer
+
+Pricing, free-tier limits, and company revenue/valuation figures are compiled from publicly available sources as of December 2026 and are subject to change. Always verify current terms directly with the respective vendor.
